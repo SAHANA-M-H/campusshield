@@ -31,9 +31,4 @@ npm run dev
 - On `401`, UI redirects user to login.
 - On `422`, `502`, `503`, UI shows clear error messages.
 
-## Key Files
 
-- `/Users/muralimanoharmga/Documents/New project/src/lib/supabaseClient.js`
-- `/Users/muralimanoharmga/Documents/New project/src/lib/backendApi.js`
-- `/Users/muralimanoharmga/Documents/New project/src/pages/AuthPage.jsx`
-- `/Users/muralimanoharmga/Documents/New project/src/pages/Dashboard.jsx`
